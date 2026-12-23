@@ -49,8 +49,8 @@ base. The image is built and pushed to ECR by CI, not by hand:
 docker build -t collection-day-lambda .
 ```
 
-`buildspec.yml` defines the CodeBuild build that produces the image and pushes
-it to ECR tagged with the commit SHA.
+The pipeline in the CDK repository builds the image and pushes it to ECR
+tagged with the commit SHA.
 
 ## Deployment
 
